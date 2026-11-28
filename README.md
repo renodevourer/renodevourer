@@ -1,4 +1,4 @@
-<p align="center">
+
   ### [ATABOOK](https://reiifayrezuu.atabook.org/) , [STRAWPAGE](https://reiivrynnzu.straw.page/) , [PATREON](https://www.patreon.com/c/reii_vrynnwaffls/about) ,  [RENO X OC DEDICATED STRAWPAGE](https://renoryn.straw.page/) , [TIKTOK](https://www.tiktok.com/@renodevourer) (Do follow me please, i post my content there hihihii)
 
 <p align="center">
